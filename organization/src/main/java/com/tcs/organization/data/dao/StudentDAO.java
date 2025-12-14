@@ -10,7 +10,7 @@ public interface StudentDAO {
 
     public StudentEntity fetchStudent(StudentEntity studentEntity) throws StudentException;
 
-    //public StudentEntity updateStudent(StudentEntity studentEntity, String oldEmailId) throws StudentException 
+    // public StudentEntity updateStudent(StudentEntity studentEntity, String oldEmailId) throws StudentException;
 
     // public boolean deleteStudent(StudentEntity studentEntity) throws StudentException;
 
