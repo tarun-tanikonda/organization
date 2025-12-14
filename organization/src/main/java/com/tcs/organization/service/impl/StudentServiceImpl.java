@@ -43,7 +43,7 @@ public class StudentServiceImpl implements StudentService {
             }
         } catch (StudentException e) {
             Error error = new Error();
-            error.setErrorMessage(e.getMessage());
+            // error.setErrorMessage(e.getMessage());
             error.setErrorCode(e.getErrorCode());
             studentResponse.getErrorList().add(error);
         }
